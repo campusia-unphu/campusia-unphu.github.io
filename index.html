@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0F2237">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Catálogo de aplicaciones docentes con IA de CampusIA UNPHU: una app por asignatura, en el navegador, citables con DOI.">
+<title>CampusIA UNPHU · Apps docentes con IA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+:root{--tinta:#0F2237;--acero:#2E4B6B;--gris:#4F6782;--papel:#F3F6FA;--linea:#D8E0E9;--linea-2:#E8EEF4;--brasa:#E4572E;--brasa-osc:#B83D1B;--forjado:#0E7C6B;--forjado-suave:#E0F3EE;--r:16px;
+--display:"Bricolage Grotesque",Georgia,serif;--texto:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;--sombra:0 1px 0 rgba(15,34,55,.05),0 14px 34px -22px rgba(15,34,55,.45)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--papel);color:var(--tinta);font:16px/1.55 var(--texto)}
+a{color:inherit}.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.top{background:var(--tinta);color:#fff;position:sticky;top:0;z-index:5}.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:62px}
+.logo{display:flex;align-items:center;gap:10px;font:800 20px var(--display);text-decoration:none;color:#fff}.logo em{font-style:normal;color:#FF8A65}.anv{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,var(--brasa),#C98200)}.anv .i{color:#fff}
+.lang{background:transparent;color:#fff;border:1px solid #3A5573;border-radius:10px;padding:7px 10px;font:600 14px var(--texto)}.lang option{color:var(--tinta)}
+.hero{margin:28px 0 8px;border-radius:24px;background:radial-gradient(600px 300px at 92% 10%,rgba(228,87,46,.38),transparent 70%),radial-gradient(500px 260px at 55% 110%,rgba(14,124,107,.35),transparent 70%),var(--tinta);color:#fff;padding:44px 38px 36px;box-shadow:var(--sombra)}
+.eyebrow{margin:0 0 12px;font:600 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#C3D3E2}
+h1{margin:0;font:800 clamp(32px,5vw,54px)/1.05 var(--display);letter-spacing:-.02em;max-width:20ch}h1 em{font-style:normal;color:#FF8A65}
+.lede{margin:16px 0 0;max-width:64ch;color:#D9E4EE;font-size:17.5px}
+.puntos{display:flex;flex-wrap:wrap;gap:8px 18px;margin:22px 0 0;padding:0;list-style:none;color:#C3D3E2;font-size:14.5px}.puntos li{display:flex;gap:7px;align-items:center}.puntos .i{color:#7FD6C4}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin:30px 0 14px}.bar h2{margin:0;font:800 26px var(--display)}
+.buscar{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--linea);border-radius:12px;padding:0 12px;min-width:min(100%,320px)}.buscar input{border:0;outline:0;font:15px var(--texto);padding:11px 0;width:100%;background:transparent;color:var(--tinta)}.buscar:focus-within{border-color:var(--brasa);box-shadow:0 0 0 3px rgba(228,87,46,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:16px}
+.app{background:#fff;border:1px solid var(--linea-2);border-radius:var(--r);box-shadow:var(--sombra);padding:22px;display:flex;flex-direction:column;gap:12px}
+.app-h{display:flex;gap:14px;align-items:flex-start}.app-ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--c,#E4572E);color:#fff;flex:none}.app-ico .i{width:24px;height:24px}
+.app h3{margin:0;font:800 22px/1.15 var(--display)}.app .asig{margin:3px 0 0;color:var(--gris);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font:700 11.5px var(--texto);border-radius:999px;padding:3px 10px;background:var(--linea-2);color:var(--acero)}.chip.ok{background:var(--forjado-suave);color:#0B5A4E}
+.app p.desc{margin:0;color:#24384F;font-size:15px}
+.autores{margin:0;padding:0;list-style:none;font-size:13.5px;color:var(--gris);display:grid;gap:3px}.autores b{color:var(--tinta);font-weight:600}.autores a{font:600 12px var(--mono);color:#0B6B5C;text-decoration:none}.autores a:hover{text-decoration:underline}
+.acciones{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:4px}
+.btn{display:inline-flex;align-items:center;gap:7px;border-radius:11px;padding:10px 15px;font:700 14.5px var(--texto);text-decoration:none;border:1.5px solid var(--linea);background:#fff;color:var(--tinta);cursor:pointer;min-height:44px}.btn:hover{border-color:var(--acero)}
+.btn.pri{background:var(--brasa-osc);border-color:var(--brasa-osc);color:#fff}.btn.pri:hover{background:#9E3315}
+.doi{font:600 12px var(--mono);color:var(--gris)}.doi a{color:#0B6B5C}
+.vacio{padding:30px;text-align:center;color:var(--gris);background:#fff;border-radius:var(--r);border:1px dashed var(--linea)}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin:34px 0 0}.info div{background:#fff;border-radius:var(--r);border:1px solid var(--linea-2);padding:18px}.info h3{margin:0 0 6px;font:700 17px var(--display)}.info p{margin:0;font-size:14.5px;color:#33485F}
+footer{margin:38px 0 0;padding:20px 0 40px;border-top:1px solid var(--linea);font-size:13px;color:var(--gris)}
+:focus-visible{outline:3px solid #1F6FEB;outline-offset:2px}.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--tinta);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}.toast.on{opacity:1}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:640px){.hero{padding:30px 22px 26px}.top .wrap{height:56px}}@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="i-ext" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h7M9 11h5"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></symbol>
+</svg>
+<header class="top"><div class="wrap"><a class="logo" href="./" aria-label="CampusIA UNPHU"><span class="anv"><svg class="i"><use href="#i-spark"/></svg></span><span>Campus<em>IA</em> UNPHU</span></a>
+<label class="sr" for="lang" data-t="idioma">Idioma</label><select id="lang" class="lang"><option value="es">Español</option><option value="en">English</option><option value="pt">Português</option></select></div></header>
+<main class="wrap">
+<section class="hero">
+  <p class="eyebrow" data-t="eyebrow">Universidad Nacional Pedro Henríquez Ureña · UNPHU</p>
+  <h1 data-t="h1" data-html>Apps de IA para aprender, <em>asignatura a asignatura</em></h1>
+  <p class="lede" data-t="lede">Herramientas docentes creadas con el profesorado a partir de la guía de cada asignatura. Funcionan en el navegador, sin instalar nada, y son abiertas y citables.</p>
+  <ul class="puntos"><li><svg class="i"><use href="#i-check"/></svg><span data-t="p1">Un solo fichero HTML, sin servidor</span></li><li><svg class="i"><use href="#i-check"/></svg><span data-t="p2">Español, inglés y portugués</span></li><li><svg class="i"><use href="#i-check"/></svg><span data-t="p3">Los datos se quedan en tu navegador</span></li><li><svg class="i"><use href="#i-check"/></svg><span data-t="p4">Código abierto (MIT) y DOI en Zenodo</span></li></ul>
+</section>
+<div class="bar"><h2 data-t="apps">Aplicaciones</h2><label class="buscar"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg><span class="sr" data-t="buscarL">Buscar</span><input id="q" type="search" autocomplete="off" placeholder="Buscar por asignatura, código o carrera"></label></div>
+<div id="lista" class="grid" aria-live="polite"></div>
+<section class="info" aria-label="Información">
+  <div><h3 data-t="i1t">¿Cómo se usan?</h3><p data-t="i1">Abre la app y pruébala con su ejemplo, que no necesita clave. Las funciones de IA usan la clave de cada persona (OpenAI, Google Gemini o Anthropic Claude), que se guarda solo en su navegador.</p></div>
+  <div><h3 data-t="i2t">¿Qué hace la IA y qué el código?</h3><p data-t="i2">La IA explica, guía o propone; lo que se puede comprobar (soluciones, citas, cálculos) lo verifica el código. Cada app indica sus límites en su ayuda.</p></div>
+  <div><h3 data-t="i3t">¿Cómo se cita?</h3><p data-t="i3">Cada app tiene autores con ORCID y un DOI de Zenodo. Usa el botón «Cómo citar» de su ficha.</p></div>
+</section>
+<footer><p data-t="pie">CampusIA UNPHU · Catálogo de aplicaciones docentes con IA. Cada aplicación es responsabilidad de sus autores y se distribuye con licencia MIT. Son herramientas de apoyo: no sustituyen a la clase ni al criterio del docente.</p></footer>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+/* ══ Catálogo: para añadir una app, añade un objeto a APPS (y su traducción en los campos {es,en,pt}). ══ */
+const APPS = [
+  {id: 'mat330', codigo: 'MAT-330', nombre: 'MAT-330', color: '#E4572E',
+   asig: {es: 'Estadística para Ingenieros', en: 'Statistics for Engineers', pt: 'Estatística para Engenheiros'},
+   plan: {es: 'Ingeniería Civil', en: 'Civil Engineering', pt: 'Engenharia Civil'},
+   desc: {es: 'Tutor de IA estructurado para las 8 unidades de la asignatura y el repaso de Cálculo I. Problemas de ingeniería civil con datos nuevos en cada intento: el código calcula la solución y corrige cada paso; la IA guía con pistas sin dar la respuesta. Ruta adaptativa con repaso espaciado y fórmulas en LaTeX. Basado en el diseño de Kestin et al. (2025).',
+          en: 'Structured AI tutor for the course’s 8 units plus a Calculus I review. Civil engineering problems with new data on every attempt: the code computes the solution and checks each step; the AI guides with hints without giving the answer. Adaptive path with spaced review and formulas in LaTeX. Based on the design by Kestin et al. (2025).',
+          pt: 'Tutor de IA estruturado para as 8 unidades da unidade curricular e a revisão de Cálculo I. Problemas de engenharia civil com dados novos em cada tentativa: o código calcula a solução e corrige cada passo; a IA orienta com pistas sem dar a resposta. Percurso adaptativo com revisão espaçada e fórmulas em LaTeX. Baseado no desenho de Kestin et al. (2025).'},
+   url: 'https://campusia-unphu.github.io/mat330/', repo: 'https://github.com/campusia-unphu/mat330', doi: '', version: '1.0.0', anio: 2026,
+   autores: [{n: 'Jaime Vladimir González De La Cruz', cita: 'González De La Cruz, J. V.', af: 'UNPHU', orcid: '0009-0004-3458-9578'}, {n: 'Fernando Borrás Rocher', cita: 'Borrás Rocher, F.', af: 'Universidad Miguel Hernández de Elche', orcid: '0000-0002-5519-4573'}],
+   titulo: 'MAT-330: tutor de IA estructurado de Estadística para Ingenieros'}
+];
+const T = {
+  es: {}, // el español está en el HTML
+  en: {idioma: 'Language', eyebrow: 'Pedro Henríquez Ureña National University · UNPHU', h1: 'AI apps for learning, <em>course by course</em>', lede: 'Teaching tools created with faculty from each course’s syllabus. They run in the browser with nothing to install, and they are open and citable.', p1: 'A single HTML file, no server', p2: 'Spanish, English and Portuguese', p3: 'Your data stays in your browser', p4: 'Open source (MIT) and a Zenodo DOI', apps: 'Applications', buscarL: 'Search', ph: 'Search by course, code or degree',
+    i1t: 'How are they used?', i1: 'Open the app and try its example, which needs no key. AI features use each person’s own key (OpenAI, Google Gemini or Anthropic Claude), stored only in their browser.', i2t: 'What does the AI do, and what does the code do?', i2: 'The AI explains, guides or proposes; whatever can be checked (solutions, quotes, calculations) is verified by the code. Each app states its limits in its help.', i3t: 'How do I cite them?', i3: 'Each app has authors with ORCID and a Zenodo DOI. Use the “How to cite” button on its card.',
+    pie: 'CampusIA UNPHU · Catalogue of AI teaching apps. Each application is the responsibility of its authors and is distributed under the MIT licence. They are support tools: they do not replace the class or the teacher’s judgement.',
+    abrir: 'Open the app', codigo: 'Code', citar: 'How to cite', copiado: 'Citation copied', doiT: 'DOI pending', vacio: 'No app matches your search.', idiomas: 'es · en · pt', autores: 'Authors'},
+  pt: {idioma: 'Idioma', eyebrow: 'Universidade Nacional Pedro Henríquez Ureña · UNPHU', h1: 'Apps de IA para aprender, <em>disciplina a disciplina</em>', lede: 'Ferramentas docentes criadas com os docentes a partir do guia de cada disciplina. Funcionam no navegador, sem instalar nada, e são abertas e citáveis.', p1: 'Um único ficheiro HTML, sem servidor', p2: 'Espanhol, inglês e português', p3: 'Os dados ficam no seu navegador', p4: 'Código aberto (MIT) e DOI no Zenodo', apps: 'Aplicações', buscarL: 'Pesquisar', ph: 'Pesquisar por disciplina, código ou curso',
+    i1t: 'Como se usam?', i1: 'Abra a app e experimente o exemplo, que não precisa de chave. As funções de IA usam a chave de cada pessoa (OpenAI, Google Gemini ou Anthropic Claude), guardada só no seu navegador.', i2t: 'O que faz a IA e o que faz o código?', i2: 'A IA explica, orienta ou propõe; o que se pode verificar (soluções, citações, cálculos) é verificado pelo código. Cada app indica os seus limites na ajuda.', i3t: 'Como se citam?', i3: 'Cada app tem autores com ORCID e um DOI do Zenodo. Use o botão «Como citar» da sua ficha.',
+    pie: 'CampusIA UNPHU · Catálogo de aplicações docentes com IA. Cada aplicação é da responsabilidade dos seus autores e distribui-se com licença MIT. São ferramentas de apoio: não substituem a aula nem o critério do docente.',
+    abrir: 'Abrir a app', codigo: 'Código', citar: 'Como citar', copiado: 'Citação copiada', doiT: 'DOI em curso', vacio: 'Nenhuma app corresponde à pesquisa.', idiomas: 'es · en · pt', autores: 'Autores'}
+};
+const ES = {abrir: 'Abrir la app', codigo: 'Código', citar: 'Cómo citar', copiado: 'Cita copiada', doiT: 'DOI en trámite', vacio: 'Ninguna app coincide con la búsqueda.', idiomas: 'es · en · pt', ph: 'Buscar por asignatura, código o carrera', autores: 'Autores'};
+const $ = id => document.getElementById(id), esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[c]);
+let L = (new URLSearchParams(location.search).get('lang')) || (() => { try { return localStorage.getItem('campusia_lang'); } catch { return null; } })() || 'es'; if (!['es', 'en', 'pt'].includes(L)) L = 'es';
+const tx = k => (L === 'es' ? ES[k] : T[L][k]) ?? ES[k];
+const ORIG = {}; document.querySelectorAll('[data-t]').forEach(el => ORIG[el.dataset.t] = el.innerHTML);
+function cita(a) {
+  const au = a.autores.map(x => x.cita).join(L === 'en' ? ' & ' : ' y ').replace(/ y (?=.* y )/g, ', ');
+  return `${au} (${a.anio}). ${a.titulo} (v${a.version}) [Software]. ${a.doi ? 'https://doi.org/' + a.doi : a.repo}`;
+}
+function pinta() {
+  document.documentElement.lang = L; $('lang').value = L;
+  document.querySelectorAll('[data-t]').forEach(el => { const k = el.dataset.t; const v = L === 'es' ? ORIG[k] : T[L][k]; if (v !== undefined) el.innerHTML = el.hasAttribute('data-html') || L === 'es' ? v : esc(v); });
+  $('q').placeholder = tx('ph');
+  const q = $('q').value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  const n = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  const vis = APPS.filter(a => !q || n([a.codigo, a.nombre, a.asig[L], a.asig.es, a.plan[L], a.plan.es, a.desc[L], a.autores.map(x => x.n).join(' ')].join(' ')).includes(q));
+  $('lista').innerHTML = vis.length ? vis.map(a => `<article class="app"><div class="app-h"><span class="app-ico" style="--c:${a.color}"><svg class="i"><use href="#i-target"/></svg></span><div><h3>${esc(a.nombre)}</h3><p class="asig">${esc(a.asig[L])}</p></div></div>
+    <div class="chips"><span class="chip">${esc(a.codigo)}</span><span class="chip">${esc(a.plan[L])}</span><span class="chip ok">${esc(tx('idiomas'))}</span></div>
+    <p class="desc">${esc(a.desc[L])}</p>
+    <ul class="autores" aria-label="${esc(tx('autores'))}">${a.autores.map(x => `<li><b>${esc(x.n)}</b> · ${esc(x.af)} · <a href="https://orcid.org/${x.orcid}" target="_blank" rel="noopener">ORCID ${x.orcid}</a></li>`).join('')}</ul>
+    <p class="doi">${a.doi ? `DOI <a href="https://doi.org/${esc(a.doi)}" target="_blank" rel="noopener">${esc(a.doi)}</a>` : esc(tx('doiT'))} · MIT · v${esc(a.version)}</p>
+    <div class="acciones"><a class="btn pri" href="${esc(a.url)}" target="_blank" rel="noopener"><svg class="i"><use href="#i-ext"/></svg>${esc(tx('abrir'))}</a><a class="btn" href="${esc(a.repo)}" target="_blank" rel="noopener"><svg class="i"><use href="#i-code"/></svg>${esc(tx('codigo'))}</a><button class="btn" type="button" data-cita="${esc(a.id)}"><svg class="i"><use href="#i-copy"/></svg>${esc(tx('citar'))}</button></div></article>`).join('')
+    : `<p class="vacio">${esc(tx('vacio'))}</p>`;
+}
+$('lang').onchange = e => { L = e.target.value; try { localStorage.setItem('campusia_lang', L); } catch {} pinta(); };
+$('q').oninput = pinta;
+document.addEventListener('click', async e => { const b = e.target.closest('[data-cita]'); if (!b) return; const a = APPS.find(x => x.id === b.dataset.cita), c = cita(a);
+  try { await navigator.clipboard.writeText(c); toast(tx('copiado') + ': ' + c); } catch { prompt(tx('citar'), c); } });
+let _t; function toast(m) { const t = $('toast'); t.textContent = m; t.classList.add('on'); clearTimeout(_t); _t = setTimeout(() => t.classList.remove('on'), 5000); }
+pinta();
+</script>
+</body></html>
