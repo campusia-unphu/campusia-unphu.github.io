@@ -6,38 +6,87 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
-:root{--tinta:#0F2237;--acero:#2E4B6B;--gris:#4F6782;--papel:#F3F6FA;--linea:#D8E0E9;--linea-2:#E8EEF4;--brasa:#E4572E;--brasa-osc:#B83D1B;--forjado:#0E7C6B;--forjado-suave:#E0F3EE;--r:16px;
+:root{--tinta:#0F2237;--acero:#2E4B6B;--gris:#4F6782;--papel:#F3F6FA;--linea:#D8E0E9;--linea-2:#E8EEF4;--verde:#439040;--verde-osc:#2E6E2C;--verde-claro:#8FD48C;--brasa:#439040;--brasa-osc:#2E6E2C;--forjado:#0E7C6B;--forjado-suave:#E0F3EE;--r:16px;
 --display:"Bricolage Grotesque",Georgia,serif;--texto:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;--sombra:0 1px 0 rgba(15,34,55,.05),0 14px 34px -22px rgba(15,34,55,.45)}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--papel);color:var(--tinta);font:16px/1.55 var(--texto)}
 a{color:inherit}.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 .top{background:var(--tinta);color:#fff;position:sticky;top:0;z-index:5}.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:62px}
-.logo{display:flex;align-items:center;gap:10px;font:800 20px var(--display);text-decoration:none;color:#fff}.logo em{font-style:normal;color:#FF8A65}.anv{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,var(--brasa),#C98200)}.anv .i{color:#fff}
+.logo{display:flex;align-items:center;gap:10px;font:800 20px var(--display);text-decoration:none;color:#fff}.logo em{font-style:normal;color:var(--verde-claro)}.anv{width:36px;height:36px;border-radius:9px;display:block;background:var(--verde)}
 .lang{background:transparent;color:#fff;border:1px solid #3A5573;border-radius:10px;padding:7px 10px;font:600 14px var(--texto)}.lang option{color:var(--tinta)}
-.hero{margin:28px 0 8px;border-radius:24px;background:radial-gradient(600px 300px at 92% 10%,rgba(228,87,46,.38),transparent 70%),radial-gradient(500px 260px at 55% 110%,rgba(14,124,107,.35),transparent 70%),var(--tinta);color:#fff;padding:44px 38px 36px;box-shadow:var(--sombra)}
+.hero{margin:28px 0 8px;border-radius:24px;background:radial-gradient(600px 300px at 92% 10%,rgba(67,144,64,.55),transparent 70%),radial-gradient(500px 260px at 55% 110%,rgba(67,144,64,.30),transparent 70%),var(--tinta);color:#fff;padding:44px 38px 36px;box-shadow:var(--sombra)}
 .eyebrow{margin:0 0 12px;font:600 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#C3D3E2}
-h1{margin:0;font:800 clamp(32px,5vw,54px)/1.05 var(--display);letter-spacing:-.02em;max-width:20ch}h1 em{font-style:normal;color:#FF8A65}
+h1{margin:0;font:800 clamp(32px,5vw,54px)/1.05 var(--display);letter-spacing:-.02em;max-width:20ch}h1 em{font-style:normal;color:var(--verde-claro)}
 .lede{margin:16px 0 0;max-width:64ch;color:#D9E4EE;font-size:17.5px}
-.puntos{display:flex;flex-wrap:wrap;gap:8px 18px;margin:22px 0 0;padding:0;list-style:none;color:#C3D3E2;font-size:14.5px}.puntos li{display:flex;gap:7px;align-items:center}.puntos .i{color:#7FD6C4}
+.puntos{display:flex;flex-wrap:wrap;gap:8px 18px;margin:22px 0 0;padding:0;list-style:none;color:#C3D3E2;font-size:14.5px}.puntos li{display:flex;gap:7px;align-items:center}.puntos .i{color:var(--verde-claro)}
 .bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin:30px 0 14px}.bar h2{margin:0;font:800 26px var(--display)}
-.buscar{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--linea);border-radius:12px;padding:0 12px;min-width:min(100%,320px)}.buscar input{border:0;outline:0;font:15px var(--texto);padding:11px 0;width:100%;background:transparent;color:var(--tinta)}.buscar:focus-within{border-color:var(--brasa);box-shadow:0 0 0 3px rgba(228,87,46,.18)}
+.buscar{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--linea);border-radius:12px;padding:0 12px;min-width:min(100%,320px)}.buscar input{border:0;outline:0;font:15px var(--texto);padding:11px 0;width:100%;background:transparent;color:var(--tinta)}.buscar:focus-within{border-color:var(--brasa);box-shadow:0 0 0 3px rgba(67,144,64,.22)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:16px}
 .app{background:#fff;border:1px solid var(--linea-2);border-radius:var(--r);box-shadow:var(--sombra);padding:22px;display:flex;flex-direction:column;gap:12px}
 .app-h{display:flex;gap:14px;align-items:flex-start}.app-ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--c,#E4572E);color:#fff;flex:none}.app-ico .i{width:24px;height:24px}
 .app h3{margin:0;font:800 22px/1.15 var(--display)}.app .asig{margin:3px 0 0;color:var(--gris);font-size:14px}
-.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font:700 11.5px var(--texto);border-radius:999px;padding:3px 10px;background:var(--linea-2);color:var(--acero)}.chip.ok{background:var(--forjado-suave);color:#0B5A4E}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font:700 11.5px var(--texto);border-radius:999px;padding:3px 10px;background:var(--linea-2);color:var(--acero)}.chip.ok{background:#E3F1E2;color:#245722}
 .app p.desc{margin:0;color:#24384F;font-size:15px}
-.autores{margin:0;padding:0;list-style:none;font-size:13.5px;color:var(--gris);display:grid;gap:3px}.autores b{color:var(--tinta);font-weight:600}.autores a{font:600 12px var(--mono);color:#0B6B5C;text-decoration:none}.autores a:hover{text-decoration:underline}
+.autores{margin:0;padding:0;list-style:none;font-size:13.5px;color:var(--gris);display:grid;gap:3px}.autores b{color:var(--tinta);font-weight:600}.autores a{font:600 12px var(--mono);color:var(--verde-osc);text-decoration:none}.autores a:hover{text-decoration:underline}
 .acciones{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:4px}
 .btn{display:inline-flex;align-items:center;gap:7px;border-radius:11px;padding:10px 15px;font:700 14.5px var(--texto);text-decoration:none;border:1.5px solid var(--linea);background:#fff;color:var(--tinta);cursor:pointer;min-height:44px}.btn:hover{border-color:var(--acero)}
-.btn.pri{background:var(--brasa-osc);border-color:var(--brasa-osc);color:#fff}.btn.pri:hover{background:#9E3315}
-.doi{font:600 12px var(--mono);color:var(--gris)}.doi a{color:#0B6B5C}
+.btn.pri{background:var(--brasa-osc);border-color:var(--brasa-osc);color:#fff}.btn.pri:hover{background:#245722}
+.doi{font:600 12px var(--mono);color:var(--gris)}.doi a{color:var(--verde-osc)}
 .vacio{padding:30px;text-align:center;color:var(--gris);background:#fff;border-radius:var(--r);border:1px dashed var(--linea)}
 .info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin:34px 0 0}.info div{background:#fff;border-radius:var(--r);border:1px solid var(--linea-2);padding:18px}.info h3{margin:0 0 6px;font:700 17px var(--display)}.info p{margin:0;font-size:14.5px;color:#33485F}
-footer{margin:38px 0 0;padding:20px 0 40px;border-top:1px solid var(--linea);font-size:13px;color:var(--gris)}
+footer{padding:20px 20px 40px;border-top:1px solid var(--linea);font-size:13px;color:var(--gris)}footer p{margin:0}footer a{color:var(--verde-osc)}
 :focus-visible{outline:3px solid #1F6FEB;outline-offset:2px}.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--tinta);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}.toast.on{opacity:1}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(max-width:640px){.hero{padding:30px 22px 26px}.top .wrap{height:56px}}@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* ── sección «La clave de IA» ── */
+.tabs button[aria-selected="false"] small{opacity:1}
+.clave{margin-top:48px}.clave ol{padding-left:0;margin-bottom:0}
+.clave { --bg:#F3F6FA; --surface:#FFFFFF; --border:#D8E0E9; --border-strong:#C4D0DC; --text:#0F2237; --muted:#4F6782; --radius:14px; --doc:#2E6E2C; }
+.clave *, .clave *::before { box-sizing: border-box; } .clave h2, .clave h3, .clave h4, .clave ol, .clave p { margin-top: 0; }
+.clave { max-width: 1060px; margin: 0 auto; padding: 0 24px 72px; }
+.clave h2 { font-family: var(--display); font-size: 1.7rem; font-weight: 800; letter-spacing: -.01em; margin-bottom: 10px; }
+.clave h3 { font-family: var(--display); font-size: 1.15rem; font-weight: 700; margin-bottom: 10px; }
+.clave p { font-size: 15px; line-height: 1.6; color: #3a3934; margin-bottom: 12px; }
+.clave .lead { font-size: 16px; max-width: 46em; margin-bottom: 28px; }
+.clave a { color: var(--doc); }
+.clave b { color: var(--text); }
+.clave code { background: #efeee9; padding: 1px 6px; border-radius: 4px; font-size: 13px; }
+.clave-bloque { background: var(--surface); border: 0.5px solid var(--border); border-radius: var(--radius); padding: 24px 26px; margin-bottom: 20px; }
+.clave-dos { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 20px; margin-bottom: 20px; }
+.clave-dos .clave-bloque { margin-bottom: 0; }
+.clave ul { padding-left: 1.2em; font-size: 15px; line-height: 1.6; color: #3a3934; }
+.clave li { margin-bottom: 6px; }
+.tabs { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; border: 0.5px solid var(--border-strong); border-radius: 99px; background: var(--bg); margin-bottom: 16px; }
+.tabs button { font: 600 13px/1 var(--texto); padding: 9px 14px; border: 0; border-radius: 99px; background: none; color: var(--muted); cursor: pointer; }
+.tabs button[aria-selected="true"], .tabs button[aria-pressed="true"] { background: var(--text); color: #fff; }
+.tabs small { font-weight: 400; opacity: .75; }
+.guia ol { list-style: none; counter-reset: p; }
+.guia li { counter-increment: p; display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 10px; padding: 10px 0; border-bottom: 0.5px solid var(--border); margin: 0; }
+.guia li::before { content: counter(p); width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--doc); color: var(--doc); display: grid; place-items: center; font: 700 12px/1 var(--texto); }
+.guia .ir { display: inline-block; margin-top: 14px; font-weight: 600; font-size: 14px; }
+.peldanos { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; align-items: end; margin-top: 8px; }
+.peldano { display: flex; flex-direction: column; padding: 18px; border-radius: var(--radius); border: 0.5px solid var(--border); background: var(--bg); }
+.peldano:nth-child(1) { min-height: 200px; }
+.peldano:nth-child(2) { min-height: 230px; background: #EAF4E9; border-color: #CFE6CE; }
+.peldano:nth-child(3) { min-height: 260px; background: #D4EAD3; border-color: #B7DAB5; }
+.peldano:nth-child(4) { min-height: 290px; background: var(--doc); border-color: var(--doc); color: #fff; }
+.peldano:nth-child(4) p, .peldano:nth-child(4) small { color: #E6F3E5; }
+.peldano h4 { font-family: var(--display); font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+.peldano p { font-size: 13px; margin: 0; }
+.peldano .precio { margin-top: auto; padding-top: 12px; font: 800 1.5rem/1 var(--display); font-variant-numeric: tabular-nums; }
+.peldano small { display: block; margin-top: 4px; font-size: 11.5px; color: var(--muted); }
+.peldano .ojo { display: block; margin-top: 6px; font-size: 11.5px; font-style: italic; opacity: .85; }
+.escalera-pie { margin: 10px 0 0 !important; font-size: 12.5px !important; color: var(--muted) !important; }
+.clave-tres { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
+.clave-tres .clave-bloque { margin-bottom: 0; }
+.clave-tres p { font-size: 14px; margin: 0; }
+@media (max-width: 800px) {
+  .clave-dos, .clave-tres { grid-template-columns: 1fr; }
+  .peldanos { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .peldano:nth-child(n) { min-height: 0; }
+}
+@media (max-width: 480px) { .peldanos { grid-template-columns: 1fr; } }
+
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -50,7 +99,7 @@ footer{margin:38px 0 0;padding:20px 0 40px;border-top:1px solid var(--linea);fon
 <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
 <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></symbol>
 </svg>
-<header class="top"><div class="wrap"><a class="logo" href="./" aria-label="CampusIA UNPHU"><span class="anv"><svg class="i"><use href="#i-spark"/></svg></span><span>Campus<em>IA</em> UNPHU</span></a>
+<header class="top"><div class="wrap"><a class="logo" href="./" aria-label="CampusIA UNPHU"><img class="anv" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAIAAABt+uBvAAAd+UlEQVR4Xu19eXhU13n3Pecuc2cfjTTSaAXtaEESiMUSGJvFZl8Eru3US/wlduO4aZI29dOmzZc6aZumzdckX53nc9wmaR3b4BgMdjCbbWwwZjNCC1pAK6B91+xz9/M9557RMAiMhuDkcWu9f/BoZu6ce+573vMuv/d3BhASJTEgdvZ3HOj47YWRBr/k05BGfV4FAmjlbGUpFRvztuRl5BvMBuCZCHzcefbFup8NBgYMtAEC+HlVTkQ0pImqmGpJe3rhny3OWwI7+zt+fv75wcCAhbPQgP6ca4eiKBrQFs4yGBj4ed3znf0dzMHO/UPBQQtnUTV1VjsURSEKqZpKdHSw823YPHKBozlN+/z6nZuKpmkczTWPNkKv6KEBjSg0az6xgihEA9oreKCiKbOq+SRRNOXzHrNmlFkFzSCzCppV0J3JrAXNWtCdyawFzVrQncmsBc1a0J0Jc1tfBwAACpCSF6HPbvlG5jkN+QP627c783gVBAHESJIiKqoCAGBplqVZrKnPpJpkVdY0jaVZrKgp0ZAmKRIDGQYy8RfncSkIACAoAgOZ3KTcJItL1dQBT3+/tx8CmqNZcrOoZd3UJAGFly760bSX0+TWn37y+Lpl62uWZk+3Giy9nj5RFog1qUg1c+ZC57xR/+h4cCx+AGNmBQEARFksSSt9fOkXF81ZTAzHL/iPXnpvV+3O0cAIS7OqpmJ7BtjQppkVnh7CqwcAgADqSkIYfgIYu9M36jXFQQBVpCKEIISxewRRiCzAjUJMO3p3QAFRFR9Z/Og9Bff++e6vt4208QxPUZSsyA9WPvzw4j8+2336ewf+7lOzIAigIIfL0iv+YesPHEbHweYDTQMXaEBX5yzfVlHTNdb5Rv1ubLc0w0KsOFERIQXZGLMSZAECaGAMiqZIikhMzUAbEIXCcpijOeIXIIVVI8iCgTFASEuKiChkYAxkC0MKfpIBhqQQR7M0zSCEBBmbOaCAkTNaDBa8WkhfYEVMs6etK16PNLU6Z1lZRvnZK2dMrCme9sStLAhbpqaaOPMz9/ypnbd//8Bzh1oO0hCqmna49VBp2vz24TaHMWFdyfrleSsyHBmyKjf2NbxWu7N3sldD2ub5W+4vXnek9fA9+fdkJ+b0TF7dXff6qH/ksaVfLHIX+QT/+21H9zW8IaqimTX/9dq/GfYPjwfG1pasNzCGlsHmN+p2tw61IoQ2lW7eOH/zj4/+qGOkg4GMlbd+d8Nz7cPtL370AgOZmort60s2JFtTQlKwbbjtlY9f7hztwIYZ4xxlRVpduMZldf3f93/yRNWXa8q31149F6f3vKWCAJAUqTi1pDi15ETnh+9ePGLhLQCnTkhDWl3veUCBZGtyTcWOgOg/0Xk81Za2oXRjdlL2X+17diw4lmZPL0svK0ktbh5obh1quTv37mJ3iaAIYTnc2NdYnlHxlbufVjXl5bO/dhqd89zzlufd7Rf8Z6+cgYBeVbC6MrPy22/99fme2oyEjOLUYovBqiENUYiF7MKsSgpg29xWXvOtNc829NYfbj3ktrqzE7MxfKxvZ+KeAcBr7DAlbC7b0j3Wva9hb0FK4f1Fa/OT89tH2qMWeguZwQdpSHNZXAihjpEOFWm6X4hg+zzDa0ibDE1+7bWvTgQnwnIYAPDcpu9vLN2Uk5g74B2QNUlD2puNbz7/wU9FRfzC4ke+vvKbA97+Z/d+q2+yryyj/N8efP6e/Htfr/uNqqmiIkmK9L0Df/dR1wlAgfuL1n5v898/VPmFup5aHJKIl9EFUUhQBFmRFKSUpZdRFPXrMy990P4+DaGJs7AMw9Fc1DoAhcPLqsLVqfa0f3nnnydDE/svvLW2eN2m0s3/570fxRMNZnbSoiICACwGC1kQgCIroyENAiircn5ywfqSDSm2FEmVUqwpiEImDm9vCGgI4EddJ1SkcYyhbagNUaihr37IN2Q32fsn+0Z8IxbeyjO8ilQjy7ePtNX31tl4m4a0s1fO9k70FKYUmDgzuVHk7rpd4JcAsJA9ffn0qnlrfrTjXy+PdfdM9n7Ycexk90fXzAHg4GViTVvLtvnCvu6xzoKUeZ6Qp2O4ffW8+147v2vIN4Td5S0zlVspiNhz91hXUAxW51TvPPfKiH/EyBkRQrIiGxiDT/BVZVf/YOsPL49fPtH5oSCHK7MWpTsysEOdCk0IaVAvaOhI8obBcBKndN8cEYQo7J4Bxsg1pBkYA8twxHZIWMQfqQqFKJzIAFrTVJ7lj7V/MOAdqM6pzknKnZ9Wuqpw1U+P/njnuVchxANDPf4uz11enFoMAPzZwy9gZ48QTeP2333z7v/VqV9ic7tlw+KWCkKIZdg+T/+e+te/eNf/+tt1//vFj34+4BlAFKrMWvRHCx78j5P/nuPK5RjupdO/+k3daxbOmrVlTjToIoRdFdkUujHjDYsTWZKt6Lk4uQAAKChCfnLBxtJNbzfvZyCztXyb2+Z+q3FfUAqO+kcBACsLVrUPX6IoUFOxA0Aoq4qiKXMS52pI++XJXwiyUJVb/bOH/l9peql6FicKZBoQwk3ztyia+sKH/+YTfAykNd1evlz95PqSDW827guIgVvnjTNtMURxNLvr3E4bb6+p2L5ozuK+yV4I6XRHuqiITrPzQl9DUAx+a82zqwrXuG3uvOR8CPQwrysXAhjtZZO/OZqLbgGe5WlIerkIr7YiPr3imW0V2yGAWc6stuG2XbW7jKzxzJUznSMdW8u3LZm7BALaYrAACpgNJkVVdlQ8gLON0S6/6EuzpwmycKz9OEszHMNBACVFLksvX5a7/ETH8Vc/fiXqtwUp7LK4nlr+lbXFa3fV7rr1LptBQXgXQCip0vPHfnqi88O78+6e45wrq/KR1iPH2o/2TFwFAHz7rb9aV7w+2Zpc21O7p353ZdaiIe8gz/LN/U0H+LdHA2Mk6xsPjr/dtL+ht54oRdXUQ62HaABVTUWIwk5quG3nuVdXF642c+YDzW+/d/Gd8eC4kTWOB8e+89u/WVuyvjBl3lhg9N2L71RlV40Fxw2MYV/D3n5vf0lqiYkzn+o+9X7b0ab+Jvx316nJ4KQ37MlLzj/ccujNxr1G1sizvIa3KjCyxqOX3nNZklWEU61bZ0Ng9U/vvVWU04V4e0FP2yOhBCEaQk7P9yQFRysAKE1D+OEBdhM0oBVNUTU1WhBhz6XKNKSnrAZXTIACEEKLwfKfj73U7+3/s9/8qaIpNKA1hCspRk//AACyKpMakLzESTkFGZqRVEnVVIiTdTxDAICBMVAUpajYkZF8VVGV2JtOzV+T9MkwcAYTmWmLTUVWiqJMnCnqz4jKiP/nWT5ajkX8i15AYG+qP2FEywAYWIPuviPvcAwHKEA6lxDQNKCNrFFBCnHq0fHxbqXZqDeNxmakr39sqI5WJywTKaQBNf2mRCCgeZaOncwnSVwKIhJrirGePzZDib1NbCyL2t11F+h6hACKsviDI/8gKCJRlkZNJwrElmyxt55WykU/io3cN43iN87tU1DQ709UpJ65fBpQgGOuufDPiNyGBf1excgabxfK+sNIvArCNfjN8YZPRyJeLAbf+v1K3HssXgXJGsbofq86+sMJoiCEM8YvIvEqKNORaeEtmob+2+sIawcExOCgdyCeJYlXQRxjMMaHMH32hdTYcc4zXgV1jnbgbJCgvv+dhTwCqYfieY54FfQZDMB3KJ8CohgrcQ73P0/itSACU10rKa7vRhA0iwA3pM0SrTmmqSx6WfQrsRKbSkRvEW346VcCFHMQIJoW4DtOTSm2u3lj5+6mPcVbSLwKIl1DsoERQgyN22+x44qKiLERhpMVWdVhWQJuTIOj9MoWcQyL+zMybl1EB4kaKcGPDCzGzxDCrGVZu+ZTWRqjKKT0kZVr7+sdQUzXFWUpOuyNvoaU1qQMjMfe41AQAKqqJJqTtpRttfE2RVMQ0j7s/LCpv5FlMPpLnufBhQ8LivDbxjeXzFlSlbsMUOB8T+3J7pPsVBuT1KUrC1ZnOTP31O1WkfaFRQ+kOdL0clyHjQBQVDkshb2Ct3usq2WwRZAFiqIyEjI2z9+irwfGjA407e/39QMKOE3ObeU1Ft6qTwkda3u/ebDZyBo3LdiSmZClYSCBa+irO95xPIoKSIq0Im9FZkLWvsa9oiLG0z6cWUGQApKmum0pjy39YjTR9YZ9db3nOQpjCwTErCmvCUrBvfV7Fs1ZvGPBAxRF3VuwcmjvUOdoRxRz0ZB2b/69d+VUHWh6W9GUmortbntqdBnHAmMOk4MYpqIqdb11L554oXmwKTsx58HKh6OXNfY19Ez2QAATLUl/vOTRKCA37Buq66uz8/at5TXZidnkeitvPdZxLGqmqqbek3/vXdnVB1sOYu3jBs0MZhQv/UXV1LAc0pBGMGN0fcFN+pkhKQR0JAwbvyo7zc4nlz3Fs0ZNw30YMhFJlQRZIPW6oAj6ldjmj7V/8OWXn3jq5S8da/9AB5voJXOX/OWaZxOMCVNdDTysci1/wbYryOHolBRN0dsJuAtGJkA+mtpK5EMgKpKgCLjbG5/MrCCynzX9X7IX9EWbvoHJm9hD6QgGjdFf7a6cqvXF6/UJReZJ4C7ibkgzGugDBsXgeHDs0vClvfV7sDsDWNFFqcWLshbJqhy9DCNlkWfDzwhwVjx9StF39D9u4mhoDOnH5YD0pm58Es94kcnolxLHBCjwyJLHClMKdQd/qzEwuEezJoNp0DvoCU1GqRBzk3KiCGREdLXqKotv6hEhJhOv4UQlXgVNG/kTym6iG/wvPlkFcM/HZXU9tfxpI2vUE/EIvejGBYymDRqlXf8QkYhEtEG64UEpGJSCxIXflpDOyjUqShwys5Mmoj/1NfmExcN+AQIcrcYD4ym2FArgCd2VfdfWsm27zu+MOY8WSWqiI5JGjSRLhSnzHEZ7NJ/qGOmY6uXqTgSCquwq0pjMTcqNs1y4E4lHQfrMZrLNaHuSppmgGHzpzH/9yfKv2E12MrmHFn2hvq+ueaDpetO7NijHcBzDpVnSHlr4MM8Zcc0NYFN/U31vXWXWougTAgpsX/DAdj1Kxr4Z+zJ2pjPNemaJR0E32b3TKg+k0xkiXkbH2M9ePm3jrU+veIZYtdPsfKLqS3/75reJLWJ0nSItvAilqDp32S8e/U+XxWU2mDGdR5XOXjn74okXcLcvpqpECO38+JWGvgZEofzk/C9VP0laF9FQFcPrIGk0blXexPbj1lw8CtK32My6vuZZEIUtYm/D3qXZVQsyF2j6rKuyq7eW18iqEnEB14/oDXsvDrY0qrKoCJMhT+tg66WhVlmT9a4eac9iS9aQdr6n9kTXCQjgaGDk8aVP3LjLpjmD6d4A94imb/BbSLwKmu5Wb3BCOpFs6qH1RMYveH916hf/uOWfbEYb8SmPL31c0mRRjUY0PYHQuQkX+hu/d/C5KO8RAMDRHEuzkiJd2736SnEMZ+bMEEKDTh2L2WgRmZrEFM3h+rnqve/rWiO3lviiGPa1auyxTfzAUzcmsYkGNEnbiC4RQjxrvNDf+Pr518gMEIWclkS3za2qNzkcq1/PGznc/zRxJiNrJIUY6dzHGDHeoLjvrmnXKw5fF73R9VqLpIi4SQkgz+B4Gj/1NC4F0YCeDHm8YU90h1t1OhPO9PTGdIIpIdma3Ofpk1RJ9y9Ij9bYGb3ZuK+xtyHKVPwkKgV5ZjI+4R3EXBm7Gz8hfur+BgIQlsPjgTGyHhRF2Y0Oki9BiHkjLM1mJ2UP+4aDUgAzQOJwHDMriJRaY8FRTCmb4hkvzFqU4cgMisGQFKIhvb1ih5EznbvyMWFxRFiF+kbzCd5fnf5FUAxGkAed0EnMHpe5U3JLO4+4Xj1XirlyajJRAQDKiny6+zTJmDSkFaQUlKSWBqVgWAorqrK2eF2eK+9k10eiLMRTqcYL2pPdtKt2Z0FyYaF7HkVRBSkFP9z2z/V99bIqF6eWlKWX7Tm/+3xvLc9ivxAlcWKmD2us761/o37343c9QfIgvVuPeZmczmMmfsdAYz7GzdVEACF9DjSNSVnkMvxdiEcgwwKANcIZ+KNt7y7IXLBq3mpiQd/Z8N1TXR8FxGCuK7cqp/rs5TMHmvdjHCIe+4mzq0G64/2ege8ffO7ByocXz1mcYHLmuHJzXLmyKl8Zv/KToz8+0nqI0JzGg2OdIx2ijHlpxHcwNLO77vW5idlF7iINoT5Pnw7xKL2TvQaWlxSJZ/mRwOiNHWeSBPjCvt6JHhZrEJeaXsFLCrqQFLw8ftlutOs8BcYn+mgEsoblfrv8kw9+cnm8+56ClW6b22VxbavYjhAa8Y+8fPbXb9Tv1olC10gDt5a42B3RFSPNAJfZ5bImG1leVpWA6B/0DfpFP+aHUZiyzLNGjmEDgj+6GQiPm2d4TK/DdAvZjz9FVoNVJz5gLQTFQEAM3FjBYEcGWKvRSuovDWmekCcKyNl4O4P5JHgpvIJXkkSzgMImWkEqhhNMzhSb22yw0AAGxMCQb3A8OI6hPnAbTPvbUxDBUlVNJRgVWWGGxmSXaxQGnLdo037lgngEQvcmlRrhn0a/Fak/9d0crfWj/U/9VyHw/Qhdhmw3jMChyDSiY2K+H74JNjHCvyGODsdZXA/jtOa28PX48yBM59FraPyoPMNHV1tWZZLRRfm3NIWdAnkZsT49D9ArUUzbIcAQwWQJ+kESJQw2aRrhxEmyhK/UcQ8Ms+rxhGxDgkBLKiaw05DRU78IsKnD5jgCAgowkCGkR1ZHeH+33v/MUSySXCCU6ci08XaO5rITs1Wkl9R6FMtMyMxOzAlKQUABWcFMJ0KGJtwqQRYkRQrLYb/gd1mTi9xFkir5BF9pamlWQhYZRFYlCuBkeq5z7oKMhbIqs5AtTi02cSaONqTb0zVNC8rBkBxCCBOiAmJA0ZSFmZV23h6WQ+QlgfRCUkjTE4WQhP+28rbluXfTgNZ5bHFE9RskLgvCT67JDyx4qL7vfNdo56NLHv/3j37utqU6TI6m/gtJFleK1a0hdcA7MCdxrl/wu+1uFrIXh1qzkubYeNtkaCLFmhLWzyS4be7eyV5cdpRte+fi4aAULE0tvTR8aSI4sXTu0s1lW7xh35krp5Mtyc9t/Pt3Lh4+3nF8Q+nGX576j4VZlYqqNA3g281Pm98zcTUnKWc0MDrHac5Pzq/vqWMYJtORZWKNTQNNDM2UpJb2TvbSEG4s3dQ80CSpIqRuw/VEJS4FkbzLwpsNDAchbWAMZenl2yt2TIQmStwlVyauZDgyytLLzlw+XZWzbNDTX5o232Qwv920vyq7OiyFrk5erSmvefXjV7yCNyMhs8a+o8hdrEcffCynpmJHn6evqf/Cmnn30ZCeCE5i6hhrGAuOLsisJAGUZ/iKjIrFc5b+pnYXptlT1GRoMtWeVuQuXjp3CcfwhSnzJkMTVdnVQTGY7sg42X1yZcHKBLNzX/0bqqbSkCYO7HeQ+LYY5h/iNNdhTEgwJUCd2oeZ/fV7sfnY3KIsXhq++I2Vf+4XfBxjSLQkNfVfUFQZQrinYfeB5v11vfV5yfl2o8PG23KSct9ve+9Cf2OaPb0qp9ob9qTYUuanl7UMthzvOK4fD8C/vDLgGTjUcmDHgj8yc5bKrEVOU6Ko4ENHmQmZu2pfvTjU4jAl5GC8kdnbsCc7MTvF6r7Q3/hR14msxDnLcpYJisizRofJidOuOB/zZhKvBUEA329/f1Pp5iJ38cnOE8O+oSSLKyQHr0xcHvGPspA5d/XchpKNp7pOegVPmiNdVqWu0c6MhAxv2GsxWENyyGqw+EVf32Rv51jnOgxUi91jx3OSchRN7Rrtauq/sK54PU0z9b11NGQEWZgIjh/vOF6RsdAv4rTFZrSN+Ieb+i8ERP8zK752sPnAsG/wQn/ToqxFjy557HT3KUEWaEh7Be/V8St2o8NqsPSMXx0LjFwZv4Khe5x2/y5yG2Fe1pQkc6KB4Yd8g9FSm9Ep0Yomy6ps5a3YJauSy+KyGx2D3gHS7eBoLtWWNuwfIqedJFV229xhOewLey28hWd4T9grKoLLkqxp6kRoAv80DaR5hg9KQRayLMOGpXCSJUlWFb/gAwCkOzImguOyKguywDFckiVp0DdIwhbBBhCFXBaXX/CH5DCgcEpJiK6xaUScEq+CEEImzmw2mCdDk5J+ekNRZQ43DilJFdMdGZIijwVHaYB3n6iKsipjVqx+8IBneb/o5xkenz5TBJL+kP6XrOHUgfwtKEKSOSnF5u4e61ZUGYDIA5OYrSGNeBMa0iEpxEIc4MlJNFmTEUJmzhyUgiRa0ZAmRyRpCF0WV4Ip0ROeHAuMYZIobgvHxesgEpcPIkzlbeU131n33b9Y/a3MhEwDY8hOzEEU7kakOzK+XP3U4jmLAQWSLC4IYJI5Kd+VT+rSBHPCV5Y/DQG9LGf5ffPuF2UxyznHaXICABxGx1xnttVgZWnWbrS7LMlL5ixNMiexkM1KyLLjLJkxsSYDbcCn4yiYZk93WVyAAgWuwoyETDNnFmRhQ8nGtUVrDYzhyWV/4ralGlmjy4rnMNc5l5xTKkuveGTxI6Vp82VVznBkZiZkxVmFEYnXByEKpdvTB70DydaUpdl3ua2pOa6c012nJFWqzlmWZk9rHWz5+spvWg3WYx0f3JN/r4Uzf9Bx7FDLAQYyJWmlNeXbq3KqWwebN5ZuWlN037Bv+GTXiY2lm1ma7RrrujR08YGFD7578Z10R/qloYtPLnsq1Z7qFXynuk5kJ+bWXj23smBlbU/txtJNAFBHLx2d45y7In/Fj4/+67B/yG1zT4YmGZp121LzXHkbV36zeaBp2De8snCVIIePtB6uzqlmaG5R1uLaq+eqs5ctz1u+t37P0fajpNEy40aLy4KIiKpY6C78sOPYiG9kRf6KIe+Q05J4d96KQy0HG/rr9fCU887FI26rW1TEIxcPry5co5cgWEyc0aAjgWuK7lNVXCgVphSxNHvk4uEsZ1aWE2eMh1oOWHlrkbsoOzH7jfo9NoM1yeLKSMi0GMxpjrRluctTbCkhKYwoajw01j7S3jHSztKchg9LEMoHwr6Ztx1sObAwq9LG20JSOM2RYeXt+y+8lWBKKE+vsBptHMPNcxfH/4t2cStIT2H3X/jtS2f+6+LQxY6RDkShuqvn24Yv3Z23Is2e7g17R/0jY4Gx1qFWl8W1qnBNy2CzilQa0KOB0Z3nXjnR+aFP8NX31lGA6hjp6BrtHA2OjfhGPCFPWA5fGbvsE3ySIg35hjwhz4aSjRaDZTwwnmhybinbJqtK23Cbpmn9nv6QGKwp34E3r8kJKNA62FKSNv+ZFV8bC44P+4Z6Jq6OBkabBppEBYfRjpF2b9gzHhwb9g2n2lPL08tCUsgb9nwitHKDxOukNaS5bamiInpCk4hCyZbk/OSC7rEuv+AvTJkXlDEn0mqwekIen+ArTi228rbGvgZJlQwM77a5+z19TpNT1VSf6CtNnS+pUs9Ej91omwxNOoyOsBzmWX7A059qT/cLPqPBVJm5aGPppn9594c8w9uN9iH/0KB3oCilyMiZr4xfdtvdBtpwebx7PDhOAzonKddldbXqbBCn2TnkG4IAFrmLaUh3j3bajPbx4LjT5PQK3uzEHEWTB7wD3rA3Th3FqyDMuNAU3HTXfzJP1RRJxQWqfupIIrhXJMoAWlREjG+wPKkqCdZJrBpCfPCAXK/hqMSQYcnhPXLaRVIlnuHXzLvv9OVTI/4RCAANGZZmRUVESGNoVg9GGHgjXWlJkRRN4VkD0I9Ok5goygICFDnCqtdiCj5MrSPCBH6Y0fsQuQ0FEVw5yvgmDx/LLYtFKmJPvUdO6UxBGUQdpHwn/5KezrR3Yo8Gkeujh/IJSBB1sRFOGynop5gR5Iy+PmZkZHJEnMAd8QeyeKPYNBjlutMl0Sr5WtfnuhmQC6Lc9ljk6Nqw+ncjV+rXswxOQWMDzbQvRuWmk4m5ePrItyVxO+k/uPxu6MSnLp9dBX1GZFZBM8isgmYVdGcya0GzFnRnMmtBsxZ0ZzJrQbMWdGcya0EzWVCcsMjnU2hIQ5vBHv3VrVmJCqHs2A0OWJ68QFSl6echPvdCuJdlyRVwfd6mVEtqQApE+mqfeyFMooAUSLWkrsvbBPMy8r9a+Y1US1pAChDm1udcVKTq2kn7auU38tLzQEiUpJDU0dd5oOPNC8Oz/30W+e+zFmzK35qXkceZuP8P18WkWzuJbx4AAAAASUVORK5CYII=" alt="" width="36" height="36"><span>Campus<em>IA</em> UNPHU</span></a>
 <label class="sr" for="lang" data-t="idioma">Idioma</label><select id="lang" class="lang"><option value="es">Español</option><option value="en">English</option><option value="pt">Português</option></select></div></header>
 <main class="wrap">
 <section class="hero">
@@ -66,13 +115,329 @@ footer{margin:38px 0 0;padding:20px 0 40px;border-top:1px solid var(--linea);fon
   <div><h3 data-t="i2t">¿Qué hace la IA y qué el código?</h3><p data-t="i2">La IA explica, guía o propone; lo que se puede comprobar (soluciones, citas, cálculos) lo verifica el código. Cada app indica sus límites en su ayuda.</p></div>
   <div><h3 data-t="i3t">¿Cómo se cita?</h3><p data-t="i3">Cada app tiene autores con ORCID y un DOI de Zenodo. Usa el botón «Cómo citar» de su ficha.</p></div>
 </section>
-<footer><p data-t="pie">CampusIA UNPHU · Catálogo de aplicaciones docentes con IA. Cada aplicación es responsabilidad de sus autores y se distribuye con licencia MIT. Son herramientas de apoyo: no sustituyen a la clase ni al criterio del docente.</p></footer>
 </main>
+
+<section class="clave" id="clave" data-lang="es">
+  <h2>La clave de IA, explicada desde cero</h2>
+  <p class="lead">Las apps que usan inteligencia artificial te piden una clave de IA la primera vez. Se consigue en diez minutos y, con un límite de gasto, nunca pagarás más de lo que decidas. Las que indican «Sin IA» en su descripción no la necesitan.</p>
+
+  <div class="clave-dos">
+    <div class="clave-bloque">
+      <h3>¿Qué es una clave de API?</h3>
+      <p>Es una contraseña larga que te da una empresa de inteligencia artificial (OpenAI, Google o Anthropic) para que una aplicación pueda pedirle trabajo a su modelo en tu nombre. Piensa en ella como una tarjeta de prepago: la app la usa para encargar el trabajo y el proveedor te cobra solo lo que gastes, normalmente céntimos.</p>
+      <p>No es lo mismo que una suscripción a ChatGPT o a Claude. Esas cuotas mensuales sirven para chatear en su web y no incluyen el uso por API: la clave se crea y se paga aparte, en la plataforma para desarrolladores de cada empresa.</p>
+    </div>
+    <div class="clave-bloque">
+      <h3>Cómo funcionan las apps</h3>
+      <ul>
+        <li>Todo ocurre en tu navegador: no hay que instalar nada ni crear una cuenta.</li>
+        <li>La app envía tu petición directamente a tu proveedor de IA con tu clave y te muestra el resultado. No pasa por ningún servidor intermedio.</li>
+        <li>La clave se guarda en tu navegador y solo se envía a tu proveedor cuando la app le pide trabajo.</li>
+        <li>Muchas apps aceptan OpenAI, Google Gemini o Anthropic Claude; algunas solo OpenAI. La descripción de cada app lo indica.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="clave-bloque guia">
+    <h3>Cómo conseguir tu clave</h3>
+    <div class="tabs" role="tablist" aria-label="Proveedor de IA">
+      <button role="tab" aria-selected="true" data-tab="openai">OpenAI <small>vale en todas las apps</small></button>
+      <button role="tab" aria-selected="false" data-tab="gemini" tabindex="-1">Google Gemini</button>
+      <button role="tab" aria-selected="false" data-tab="anthropic" tabindex="-1">Anthropic Claude</button>
+    </div>
+    <div role="tabpanel" data-panel="openai">
+      <ol>
+        <li><div>Entra en <a href="https://platform.openai.com" target="_blank" rel="noopener">platform.openai.com</a> y crea una cuenta. Es la plataforma para desarrolladores, distinta de ChatGPT, aunque puedes usar el mismo correo.</div></li>
+        <li><div>En <b>Billing</b>, añade un método de pago y compra un crédito pequeño, por ejemplo 5 €. Es saldo de prepago: cuando se acaba, deja de funcionar sin cobrarte más.</div></li>
+        <li><div>En <b>Limits</b>, fija un límite de gasto mensual bajo. Así controlas lo que puedes gastar como mucho.</div></li>
+        <li><div>En <b>API keys</b>, pulsa <b>Create new secret key</b>. Empieza por <code>sk-</code>. Cópiala en ese momento: no se vuelve a mostrar.</div></li>
+        <li><div>Pégala en la app cuando te la pida.</div></li>
+      </ol>
+      <a class="ir" href="https://platform.openai.com/api-keys" target="_blank" rel="noopener">Abrir la página de claves de OpenAI</a>
+    </div>
+    <div role="tabpanel" data-panel="gemini" hidden>
+      <ol>
+        <li><div>Entra en <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com</a> con tu cuenta de Google.</div></li>
+        <li><div>Acepta las condiciones y pulsa <b>Create API key</b>. Google ofrece una capa gratuita con límites de uso, suficiente para probar.</div></li>
+        <li><div>Copia la clave (empieza por <code>AIza</code>).</div></li>
+        <li><div>Si la usas mucho, la capa gratuita se queda corta: activa la facturación en Google Cloud y fija un presupuesto con alerta.</div></li>
+        <li><div>Pégala en la app, eligiendo Google Gemini como proveedor.</div></li>
+      </ol>
+      <a class="ir" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Abrir Google AI Studio</a>
+    </div>
+    <div role="tabpanel" data-panel="anthropic" hidden>
+      <ol>
+        <li><div>Entra en <a href="https://console.anthropic.com" target="_blank" rel="noopener">console.anthropic.com</a> y crea una cuenta. Es distinta de la suscripción a Claude.</div></li>
+        <li><div>En <b>Billing</b>, compra un crédito pequeño de prepago.</div></li>
+        <li><div>En <b>Limits</b>, fija un límite de gasto mensual.</div></li>
+        <li><div>En <b>API keys</b>, pulsa <b>Create key</b> y cópiala (empieza por <code>sk-ant-</code>).</div></li>
+        <li><div>Pégala en la app, eligiendo Anthropic Claude como proveedor.</div></li>
+      </ol>
+      <a class="ir" href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener">Abrir la consola de Anthropic</a>
+    </div>
+  </div>
+
+  <div class="clave-bloque">
+    <h3>¿Qué modelo elegir?</h3>
+    <p>Con la misma clave puedes usar varios modelos, de menor a mayor capacidad. Se paga por <b>tokens</b> (un token es más o menos tres cuartos de palabra): los de <b>entrada</b> son lo que la app envía al modelo y los de <b>salida</b>, lo que el modelo escribe. Entre el más barato y el más caro de un mismo proveedor el precio puede multiplicarse por cien, así que empieza por el económico y sube solo si el resultado no te convence.</p>
+    <div class="tabs" role="group" aria-label="Ver modelos de">
+      <button type="button" data-prov="openai" aria-pressed="true">OpenAI</button>
+      <button type="button" data-prov="anthropic" aria-pressed="false">Anthropic Claude</button>
+      <button type="button" data-prov="gemini" aria-pressed="false">Google Gemini</button>
+    </div>
+    <div class="escalera" data-prov="openai">
+      <div class="peldanos">
+        <div class="peldano"><h4>GPT-6 Luna</h4><p>Tareas acotadas y de gran volumen</p><span class="precio">0,10 / 0,50</span><small>USD por millón de tokens, entrada / salida</small></div>
+        <div class="peldano"><h4>GPT-6.1 Terra</h4><p>Uso del ordenador, razonamiento visual y trabajo de oficina</p><span class="precio">1 / 5</span><small>USD por millón de tokens, entrada / salida</small></div>
+        <div class="peldano"><h4>GPT-6.1 Sol</h4><p>Equilibrio entre capacidad y coste para programación y trabajo profesional</p><span class="precio">2 / 10</span><small>USD por millón de tokens, entrada / salida</small></div>
+        <div class="peldano"><h4>GPT-6 Astra</h4><p>El razonamiento y la programación más exigentes</p><span class="precio">10 / 50</span><small>USD por millón de tokens, entrada / salida</small></div>
+      </div>
+      <p class="escalera-pie">Tarifas base de OpenAI, finales de 2026 (fuente: LISDATA).</p>
+    </div>
+    <div class="escalera" data-prov="anthropic" hidden>
+      <div class="peldanos">
+        <div class="peldano"><h4>Claude Haiku 5.5</h4><p>Rápido y económico, para tareas acotadas y de mucho volumen</p><span class="precio">0,10 / 0,50</span><small>USD por millón de tokens, entrada / salida</small><span class="ojo">Con más de 100.000 tokens de entrada por petición sube a 0,50 / 2,50.</span></div>
+        <div class="peldano"><h4>Claude Sonnet 5.5</h4><p>Equilibrio entre capacidad y coste para el trabajo diario</p><span class="precio">2 / 10</span><small>USD por millón de tokens, entrada / salida</small></div>
+        <div class="peldano"><h4>Claude Opus 5.5</h4><p>Razonamiento complejo, programación y tareas largas</p><span class="precio">4 / 20</span><small>USD por millón de tokens, entrada / salida</small></div>
+        <div class="peldano"><h4>Claude Fable 5.1</h4><p>El más capaz disponible al público, para lo más exigente</p><span class="precio">10 / 50</span><small>USD por millón de tokens, entrada / salida</small></div>
+      </div>
+      <p class="escalera-pie">Tarifas base publicadas por Anthropic, consultadas el 18 de noviembre de 2026.</p>
+    </div>
+    <div class="escalera" data-prov="gemini" hidden>
+      <div class="peldanos">
+        <div class="peldano"><h4>Gemini 3.1 Flash-Lite</h4><p>El más económico, para tareas sencillas y de mucho volumen</p><span class="precio">0,25 / 1,50</span><small>USD por millón de tokens, entrada / salida</small><span class="ojo">Con capa gratuita.</span></div>
+        <div class="peldano"><h4>Gemini 3.8 Flash</h4><p>Rápido y equilibrado para el trabajo diario</p><span class="precio">0,75 / 3,75</span><small>USD por millón de tokens, entrada / salida</small><span class="ojo">Con capa gratuita. Precio de lanzamiento hasta el 31 de diciembre; después, 1,50 / 7,50.</span></div>
+        <div class="peldano"><h4>Gemini 3.1 Pro</h4><p>Razonamiento complejo y documentos largos</p><span class="precio">2 / 12</span><small>USD por millón de tokens, entrada / salida</small><span class="ojo">Sin capa gratuita.</span></div>
+        <div class="peldano"><h4>Gemini 4 Argon</h4><p>El modelo más capaz de Google</p><span class="precio">4 / 20</span><small>USD por millón de tokens, entrada / salida</small><span class="ojo">Sin capa gratuita. Desde el 1 de diciembre; hasta entonces, 2 / 10.</span></div>
+      </div>
+      <p class="escalera-pie">Tarifas de pago de la API de Gemini (hasta 200.000 tokens de entrada), consultadas el 18 de noviembre de 2026.</p>
+    </div>
+  </div>
+
+  <div class="clave-tres">
+    <div class="clave-bloque"><h3>¿Cuánto cuesta?</h3><p>Se paga por uso. Con un modelo económico, cada tarea suele costar céntimos; los trabajos largos, como un documento extenso o un banco de preguntas grande, rondan el euro.</p></div>
+    <div class="clave-bloque"><h3>¿Es seguro?</h3><p>La clave se guarda solo en tu navegador, nunca en un servidor de estas apps. Si usas un ordenador compartido, bórrala al terminar.</p></div>
+    <div class="clave-bloque"><h3>Si se te escapa</h3><p>No la pegues en chats ni redes. Si crees que alguien la ha visto, revócala en la web del proveedor y crea otra: la antigua deja de funcionar al momento.</p></div>
+  </div>
+</section>
+
+<section class="clave" id="clave-en" data-lang="en" hidden>
+  <h2>Your AI key, explained from scratch</h2>
+  <p class="lead">The apps that use artificial intelligence ask for an AI key the first time. Getting one takes ten minutes and, with a spending limit, you will never pay more than you decide. Apps marked “No AI” in their description don't need one.</p>
+
+  <div class="clave-dos">
+    <div class="clave-bloque">
+      <h3>What is an API key?</h3>
+      <p>It is a long password that an AI company (OpenAI, Google or Anthropic) gives you so that an application can ask its model to do work on your behalf. Think of it as a prepaid card: the app uses it to order the work and the provider charges you only for what you use, usually cents.</p>
+      <p>It is not the same as a ChatGPT or Claude subscription. Those monthly plans are for chatting on their website and do not include API usage: the key is created and paid for separately, on each company's developer platform.</p>
+    </div>
+    <div class="clave-bloque">
+      <h3>How the apps work</h3>
+      <ul>
+        <li>Everything happens in your browser: nothing to install and no account to create.</li>
+        <li>The app sends your request straight to your AI provider with your key and shows you the result. No intermediate server is involved.</li>
+        <li>The key is stored in your browser and is only sent to your provider when the app asks it to do work.</li>
+        <li>Many apps accept OpenAI, Google Gemini or Anthropic Claude; some only OpenAI. Each app's description says which.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="clave-bloque guia">
+    <h3>How to get your key</h3>
+    <div class="tabs" role="tablist" aria-label="AI provider">
+      <button role="tab" aria-selected="true" data-tab="openai">OpenAI <small>works in every app</small></button>
+      <button role="tab" aria-selected="false" data-tab="gemini" tabindex="-1">Google Gemini</button>
+      <button role="tab" aria-selected="false" data-tab="anthropic" tabindex="-1">Anthropic Claude</button>
+    </div>
+    <div role="tabpanel" data-panel="openai">
+      <ol>
+        <li><div>Go to <a href="https://platform.openai.com" target="_blank" rel="noopener">platform.openai.com</a> and create an account. It is the developer platform, separate from ChatGPT, although you can use the same email.</div></li>
+        <li><div>Under <b>Billing</b>, add a payment method and buy a small credit, for example $5. It is prepaid balance: when it runs out, it stops working without charging you more.</div></li>
+        <li><div>Under <b>Limits</b>, set a low monthly spending limit. That caps the most you can spend.</div></li>
+        <li><div>Under <b>API keys</b>, click <b>Create new secret key</b>. It starts with <code>sk-</code>. Copy it right away: it is not shown again.</div></li>
+        <li><div>Paste it into the app when asked.</div></li>
+      </ol>
+      <a class="ir" href="https://platform.openai.com/api-keys" target="_blank" rel="noopener">Open the OpenAI keys page</a>
+    </div>
+    <div role="tabpanel" data-panel="gemini" hidden>
+      <ol>
+        <li><div>Go to <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com</a> with your Google account.</div></li>
+        <li><div>Accept the terms and click <b>Create API key</b>. Google offers a free tier with usage limits, enough to try things out.</div></li>
+        <li><div>Copy the key (it starts with <code>AIza</code>).</div></li>
+        <li><div>If you use it a lot, the free tier falls short: enable billing in Google Cloud and set a budget with an alert.</div></li>
+        <li><div>Paste it into the app, choosing Google Gemini as the provider.</div></li>
+      </ol>
+      <a class="ir" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Open Google AI Studio</a>
+    </div>
+    <div role="tabpanel" data-panel="anthropic" hidden>
+      <ol>
+        <li><div>Go to <a href="https://console.anthropic.com" target="_blank" rel="noopener">console.anthropic.com</a> and create an account. It is separate from a Claude subscription.</div></li>
+        <li><div>Under <b>Billing</b>, buy a small prepaid credit.</div></li>
+        <li><div>Under <b>Limits</b>, set a monthly spending limit.</div></li>
+        <li><div>Under <b>API keys</b>, click <b>Create key</b> and copy it (it starts with <code>sk-ant-</code>).</div></li>
+        <li><div>Paste it into the app, choosing Anthropic Claude as the provider.</div></li>
+      </ol>
+      <a class="ir" href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener">Open the Anthropic console</a>
+    </div>
+  </div>
+
+  <div class="clave-bloque">
+    <h3>Which model should I choose?</h3>
+    <p>With the same key you can use several models, from least to most capable. You pay per <b>token</b> (a token is roughly three quarters of a word): <b>input</b> tokens are what the app sends to the model and <b>output</b> tokens are what the model writes. Between the cheapest and the most expensive model from the same provider the price can be a hundred times higher, so start with the budget one and move up only if the result doesn't convince you.</p>
+    <div class="tabs" role="group" aria-label="Show models from">
+      <button type="button" data-prov="openai" aria-pressed="true">OpenAI</button>
+      <button type="button" data-prov="anthropic" aria-pressed="false">Anthropic Claude</button>
+      <button type="button" data-prov="gemini" aria-pressed="false">Google Gemini</button>
+    </div>
+    <div class="escalera" data-prov="openai">
+      <div class="peldanos">
+        <div class="peldano"><h4>GPT-6 Luna</h4><p>Narrow, high-volume tasks</p><span class="precio">0.10 / 0.50</span><small>USD per million tokens, input / output</small></div>
+        <div class="peldano"><h4>GPT-6.1 Terra</h4><p>Computer use, visual reasoning and office work</p><span class="precio">1 / 5</span><small>USD per million tokens, input / output</small></div>
+        <div class="peldano"><h4>GPT-6.1 Sol</h4><p>Balance of capability and cost for coding and professional work</p><span class="precio">2 / 10</span><small>USD per million tokens, input / output</small></div>
+        <div class="peldano"><h4>GPT-6 Astra</h4><p>The most demanding reasoning and coding</p><span class="precio">10 / 50</span><small>USD per million tokens, input / output</small></div>
+      </div>
+      <p class="escalera-pie">OpenAI base rates, late 2026 (source: LISDATA).</p>
+    </div>
+    <div class="escalera" data-prov="anthropic" hidden>
+      <div class="peldanos">
+        <div class="peldano"><h4>Claude Haiku 5.5</h4><p>Fast and affordable, for narrow, high-volume tasks</p><span class="precio">0.10 / 0.50</span><small>USD per million tokens, input / output</small><span class="ojo">Above 100,000 input tokens per request it rises to 0.50 / 2.50.</span></div>
+        <div class="peldano"><h4>Claude Sonnet 5.5</h4><p>Balance of capability and cost for everyday work</p><span class="precio">2 / 10</span><small>USD per million tokens, input / output</small></div>
+        <div class="peldano"><h4>Claude Opus 5.5</h4><p>Complex reasoning, coding and long tasks</p><span class="precio">4 / 20</span><small>USD per million tokens, input / output</small></div>
+        <div class="peldano"><h4>Claude Fable 5.1</h4><p>The most capable publicly available model, for the most demanding work</p><span class="precio">10 / 50</span><small>USD per million tokens, input / output</small></div>
+      </div>
+      <p class="escalera-pie">Base rates published by Anthropic, checked on 18 November 2026.</p>
+    </div>
+    <div class="escalera" data-prov="gemini" hidden>
+      <div class="peldanos">
+        <div class="peldano"><h4>Gemini 3.1 Flash-Lite</h4><p>The cheapest, for simple, high-volume tasks</p><span class="precio">0.25 / 1.50</span><small>USD per million tokens, input / output</small><span class="ojo">Free tier available.</span></div>
+        <div class="peldano"><h4>Gemini 3.8 Flash</h4><p>Fast and balanced for everyday work</p><span class="precio">0.75 / 3.75</span><small>USD per million tokens, input / output</small><span class="ojo">Free tier available. Launch price until 31 December; then 1.50 / 7.50.</span></div>
+        <div class="peldano"><h4>Gemini 3.1 Pro</h4><p>Complex reasoning and long documents</p><span class="precio">2 / 12</span><small>USD per million tokens, input / output</small><span class="ojo">No free tier.</span></div>
+        <div class="peldano"><h4>Gemini 4 Argon</h4><p>Google's most capable model</p><span class="precio">4 / 20</span><small>USD per million tokens, input / output</small><span class="ojo">No free tier. From 1 December; until then, 2 / 10.</span></div>
+      </div>
+      <p class="escalera-pie">Paid Gemini API rates (up to 200,000 input tokens), checked on 18 November 2026.</p>
+    </div>
+  </div>
+
+  <div class="clave-tres">
+    <div class="clave-bloque"><h3>How much does it cost?</h3><p>You pay per use. With a budget model, each task usually costs cents; long jobs, such as a lengthy document or a large question bank, come to around one euro.</p></div>
+    <div class="clave-bloque"><h3>Is it safe?</h3><p>The key is stored only in your browser, never on a server of these apps. If you use a shared computer, delete it when you finish.</p></div>
+    <div class="clave-bloque"><h3>If it leaks</h3><p>Don't paste it in chats or on social media. If you think someone has seen it, revoke it on the provider's website and create a new one: the old one stops working immediately.</p></div>
+  </div>
+</section>
+<section class="clave" id="clave-pt" data-lang="pt" hidden>
+  <h2>A chave de IA, explicada do zero</h2>
+  <p class="lead">Os apps que usam inteligência artificial pedem uma chave de IA na primeira vez. Você a consegue em dez minutos e, com um limite de gastos, nunca pagará mais do que decidir. Os que indicam «Sem IA» na descrição não precisam dela.</p>
+
+  <div class="clave-dos">
+    <div class="clave-bloque">
+      <h3>O que é uma chave de API?</h3>
+      <p>É uma senha longa que uma empresa de inteligência artificial (OpenAI, Google ou Anthropic) fornece para que um aplicativo possa pedir trabalho ao modelo dela em seu nome. Pense nela como um cartão pré-pago: o app a usa para encomendar o trabalho e o fornecedor cobra apenas o que você gastar, normalmente centavos.</p>
+      <p>Não é o mesmo que uma assinatura do ChatGPT ou do Claude. Essas mensalidades servem para conversar no site deles e não incluem o uso por API: a chave é criada e paga à parte, na plataforma para desenvolvedores de cada empresa.</p>
+    </div>
+    <div class="clave-bloque">
+      <h3>Como os apps funcionam</h3>
+      <ul>
+        <li>Tudo acontece no seu navegador: não é preciso instalar nada nem criar uma conta.</li>
+        <li>O app envia o seu pedido diretamente ao seu fornecedor de IA com a sua chave e mostra o resultado. Não passa por nenhum servidor intermediário.</li>
+        <li>A chave fica guardada no seu navegador e só é enviada ao seu fornecedor quando o app pede trabalho a ele.</li>
+        <li>Muitos apps aceitam OpenAI, Google Gemini ou Anthropic Claude; alguns, apenas OpenAI. A descrição de cada app indica isso.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="clave-bloque guia">
+    <h3>Como obter a sua chave</h3>
+    <div class="tabs" role="tablist" aria-label="Fornecedor de IA">
+      <button role="tab" aria-selected="true" data-tab="openai">OpenAI <small>funciona em todos os apps</small></button>
+      <button role="tab" aria-selected="false" data-tab="gemini" tabindex="-1">Google Gemini</button>
+      <button role="tab" aria-selected="false" data-tab="anthropic" tabindex="-1">Anthropic Claude</button>
+    </div>
+    <div role="tabpanel" data-panel="openai">
+      <ol>
+        <li><div>Acesse <a href="https://platform.openai.com" target="_blank" rel="noopener">platform.openai.com</a> e crie uma conta. É a plataforma para desenvolvedores, diferente do ChatGPT, embora você possa usar o mesmo e-mail.</div></li>
+        <li><div>Em <b>Billing</b>, adicione um meio de pagamento e compre um crédito pequeno, por exemplo 5 USD. É saldo pré-pago: quando acaba, deixa de funcionar sem cobrar mais.</div></li>
+        <li><div>Em <b>Limits</b>, defina um limite de gastos mensal baixo. Assim você controla o máximo que pode gastar.</div></li>
+        <li><div>Em <b>API keys</b>, clique em <b>Create new secret key</b>. Ela começa com <code>sk-</code>. Copie-a nesse momento: ela não é mostrada de novo.</div></li>
+        <li><div>Cole-a no app quando ele pedir.</div></li>
+      </ol>
+      <a class="ir" href="https://platform.openai.com/api-keys" target="_blank" rel="noopener">Abrir a página de chaves da OpenAI</a>
+    </div>
+    <div role="tabpanel" data-panel="gemini" hidden>
+      <ol>
+        <li><div>Acesse <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com</a> com a sua conta do Google.</div></li>
+        <li><div>Aceite os termos e clique em <b>Create API key</b>. O Google oferece um nível gratuito com limites de uso, suficiente para testar.</div></li>
+        <li><div>Copie a chave (começa com <code>AIza</code>).</div></li>
+        <li><div>Se você usar muito, o nível gratuito fica curto: ative o faturamento no Google Cloud e defina um orçamento com alerta.</div></li>
+        <li><div>Cole-a no app, escolhendo Google Gemini como fornecedor.</div></li>
+      </ol>
+      <a class="ir" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Abrir o Google AI Studio</a>
+    </div>
+    <div role="tabpanel" data-panel="anthropic" hidden>
+      <ol>
+        <li><div>Acesse <a href="https://console.anthropic.com" target="_blank" rel="noopener">console.anthropic.com</a> e crie uma conta. É diferente da assinatura do Claude.</div></li>
+        <li><div>Em <b>Billing</b>, compre um crédito pré-pago pequeno.</div></li>
+        <li><div>Em <b>Limits</b>, defina um limite de gastos mensal.</div></li>
+        <li><div>Em <b>API keys</b>, clique em <b>Create key</b> e copie-a (começa com <code>sk-ant-</code>).</div></li>
+        <li><div>Cole-a no app, escolhendo Anthropic Claude como fornecedor.</div></li>
+      </ol>
+      <a class="ir" href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener">Abrir o console da Anthropic</a>
+    </div>
+  </div>
+
+  <div class="clave-bloque">
+    <h3>Qual modelo escolher?</h3>
+    <p>Com a mesma chave você pode usar vários modelos, do menos ao mais capaz. Paga-se por <b>tokens</b> (um token equivale a cerca de três quartos de palavra): os de <b>entrada</b> são o que o app envia ao modelo e os de <b>saída</b>, o que o modelo escreve. Entre o mais barato e o mais caro de um mesmo fornecedor o preço pode ser multiplicado por cem; por isso, comece pelo econômico e suba apenas se o resultado não convencer você.</p>
+    <div class="tabs" role="group" aria-label="Ver modelos de">
+      <button type="button" data-prov="openai" aria-pressed="true">OpenAI</button>
+      <button type="button" data-prov="anthropic" aria-pressed="false">Anthropic Claude</button>
+      <button type="button" data-prov="gemini" aria-pressed="false">Google Gemini</button>
+    </div>
+    <div class="escalera" data-prov="openai">
+      <div class="peldanos">
+        <div class="peldano"><h4>GPT-6 Luna</h4><p>Tarefas delimitadas e de grande volume</p><span class="precio">0,10 / 0,50</span><small>USD por milhão de tokens, entrada / saída</small></div>
+        <div class="peldano"><h4>GPT-6.1 Terra</h4><p>Uso do computador, raciocínio visual e trabalho de escritório</p><span class="precio">1 / 5</span><small>USD por milhão de tokens, entrada / saída</small></div>
+        <div class="peldano"><h4>GPT-6.1 Sol</h4><p>Equilíbrio entre capacidade e custo para programação e trabalho profissional</p><span class="precio">2 / 10</span><small>USD por milhão de tokens, entrada / saída</small></div>
+        <div class="peldano"><h4>GPT-6 Astra</h4><p>O raciocínio e a programação mais exigentes</p><span class="precio">10 / 50</span><small>USD por milhão de tokens, entrada / saída</small></div>
+      </div>
+      <p class="escalera-pie">Tarifas base da OpenAI, final de 2026 (fonte: LISDATA).</p>
+    </div>
+    <div class="escalera" data-prov="anthropic" hidden>
+      <div class="peldanos">
+        <div class="peldano"><h4>Claude Haiku 5.5</h4><p>Rápido e econômico, para tarefas delimitadas e de muito volume</p><span class="precio">0,10 / 0,50</span><small>USD por milhão de tokens, entrada / saída</small><span class="ojo">Com mais de 100.000 tokens de entrada por pedido, sobe para 0,50 / 2,50.</span></div>
+        <div class="peldano"><h4>Claude Sonnet 5.5</h4><p>Equilíbrio entre capacidade e custo para o trabalho diário</p><span class="precio">2 / 10</span><small>USD por milhão de tokens, entrada / saída</small></div>
+        <div class="peldano"><h4>Claude Opus 5.5</h4><p>Raciocínio complexo, programação e tarefas longas</p><span class="precio">4 / 20</span><small>USD por milhão de tokens, entrada / saída</small></div>
+        <div class="peldano"><h4>Claude Fable 5.1</h4><p>O mais capaz disponível ao público, para o mais exigente</p><span class="precio">10 / 50</span><small>USD por milhão de tokens, entrada / saída</small></div>
+      </div>
+      <p class="escalera-pie">Tarifas base publicadas pela Anthropic, consultadas em 18 de novembro de 2026.</p>
+    </div>
+    <div class="escalera" data-prov="gemini" hidden>
+      <div class="peldanos">
+        <div class="peldano"><h4>Gemini 3.1 Flash-Lite</h4><p>O mais econômico, para tarefas simples e de muito volume</p><span class="precio">0,25 / 1,50</span><small>USD por milhão de tokens, entrada / saída</small><span class="ojo">Com nível gratuito.</span></div>
+        <div class="peldano"><h4>Gemini 3.8 Flash</h4><p>Rápido e equilibrado para o trabalho diário</p><span class="precio">0,75 / 3,75</span><small>USD por milhão de tokens, entrada / saída</small><span class="ojo">Com nível gratuito. Preço de lançamento até 31 de dezembro; depois, 1,50 / 7,50.</span></div>
+        <div class="peldano"><h4>Gemini 3.1 Pro</h4><p>Raciocínio complexo e documentos longos</p><span class="precio">2 / 12</span><small>USD por milhão de tokens, entrada / saída</small><span class="ojo">Sem nível gratuito.</span></div>
+        <div class="peldano"><h4>Gemini 4 Argon</h4><p>O modelo mais capaz do Google</p><span class="precio">4 / 20</span><small>USD por milhão de tokens, entrada / saída</small><span class="ojo">Sem nível gratuito. A partir de 1º de dezembro; até lá, 2 / 10.</span></div>
+      </div>
+      <p class="escalera-pie">Tarifas pagas da API do Gemini (até 200.000 tokens de entrada), consultadas em 18 de novembro de 2026.</p>
+    </div>
+  </div>
+
+  <div class="clave-tres">
+    <div class="clave-bloque"><h3>Quanto custa?</h3><p>Paga-se pelo uso. Com um modelo econômico, cada tarefa costuma custar centavos; os trabalhos longos, como um documento extenso ou um banco de questões grande, ficam em torno de um euro.</p></div>
+    <div class="clave-bloque"><h3>É seguro?</h3><p>A chave fica guardada apenas no seu navegador, nunca em um servidor destes apps. Se você usa um computador compartilhado, apague-a ao terminar.</p></div>
+    <div class="clave-bloque"><h3>Se ela vazar</h3><p>Não a cole em chats nem em redes sociais. Se achar que alguém a viu, revogue-a no site do fornecedor e crie outra: a antiga deixa de funcionar na hora.</p></div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <p><span data-t="footDev">Desarrollado por</span> <a href="https://github.com/fborrasumh" target="_blank" rel="noopener">@fborrasumh</a> · Universidad Miguel Hernández de Elche</p>
+  <p style="margin-top:6px;" data-t="footKey">Tu clave de IA se guarda en tu navegador y nunca se envía a terceros.</p>
+  <p style="margin-top:6px;" data-t="pie">CampusIA UNPHU · Catálogo de aplicaciones docentes con IA. Cada aplicación es responsabilidad de sus autores y se distribuye con licencia MIT. Son herramientas de apoyo: no sustituyen a la clase ni al criterio del docente.</p>
+</footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 /* ══ Catálogo: para añadir una app, añade un objeto a APPS (y su traducción en los campos {es,en,pt}). ══ */
 const APPS = [
-  {id: 'mat330', codigo: 'MAT-330', nombre: 'MAT-330', color: '#E4572E',
+  {id: 'mat330', codigo: 'MAT-330', nombre: 'MAT-330', color: '#439040',
    asig: {es: 'Estadística para Ingenieros', en: 'Statistics for Engineers', pt: 'Estatística para Engenheiros'},
    plan: {es: 'Ingeniería Civil', en: 'Civil Engineering', pt: 'Engenharia Civil'},
    desc: {es: 'Tutor de IA estructurado para las 8 unidades de la asignatura y el repaso de Cálculo I. Problemas de ingeniería civil con datos nuevos en cada intento: el código calcula la solución y corrige cada paso; la IA guía con pistas sin dar la respuesta. Ruta adaptativa con repaso espaciado y fórmulas en LaTeX. Basado en el diseño de Kestin et al. (2025).',
@@ -86,11 +451,11 @@ const T = {
   es: {}, // el español está en el HTML
   en: {idioma: 'Language', eyebrow: 'Pedro Henríquez Ureña National University · UNPHU', h1: 'AI apps for learning, <em>course by course</em>', lede: 'Teaching tools created with faculty from each course’s syllabus. They run in the browser with nothing to install, and they are open and citable.', p1: 'A single HTML file, no server', p2: 'Spanish, English and Portuguese', p3: 'Your data stays in your browser', p4: 'Open source (MIT) and a Zenodo DOI', apps: 'Applications', buscarL: 'Search', ph: 'Search by course, code or degree',
     i1t: 'How are they used?', i1: 'Open the app and try its example, which needs no key. AI features use each person’s own key (OpenAI, Google Gemini or Anthropic Claude), stored only in their browser.', i2t: 'What does the AI do, and what does the code do?', i2: 'The AI explains, guides or proposes; whatever can be checked (solutions, quotes, calculations) is verified by the code. Each app states its limits in its help.', i3t: 'How do I cite them?', i3: 'Each app has authors with ORCID and a Zenodo DOI. Use the “How to cite” button on its card.',
-    pie: 'CampusIA UNPHU · Catalogue of AI teaching apps. Each application is the responsibility of its authors and is distributed under the MIT licence. They are support tools: they do not replace the class or the teacher’s judgement.',
+    footDev: 'Developed by', footKey: 'Your AI key is stored in your browser and never sent to third parties.', pie: 'CampusIA UNPHU · Catalogue of AI teaching apps. Each application is the responsibility of its authors and is distributed under the MIT licence. They are support tools: they do not replace the class or the teacher’s judgement.',
     abrir: 'Open the app', codigo: 'Code', citar: 'How to cite', copiado: 'Citation copied', doiT: 'DOI pending', vacio: 'No app matches your search.', idiomas: 'es · en · pt', autores: 'Authors'},
   pt: {idioma: 'Idioma', eyebrow: 'Universidade Nacional Pedro Henríquez Ureña · UNPHU', h1: 'Apps de IA para aprender, <em>disciplina a disciplina</em>', lede: 'Ferramentas docentes criadas com os docentes a partir do guia de cada disciplina. Funcionam no navegador, sem instalar nada, e são abertas e citáveis.', p1: 'Um único ficheiro HTML, sem servidor', p2: 'Espanhol, inglês e português', p3: 'Os dados ficam no seu navegador', p4: 'Código aberto (MIT) e DOI no Zenodo', apps: 'Aplicações', buscarL: 'Pesquisar', ph: 'Pesquisar por disciplina, código ou curso',
     i1t: 'Como se usam?', i1: 'Abra a app e experimente o exemplo, que não precisa de chave. As funções de IA usam a chave de cada pessoa (OpenAI, Google Gemini ou Anthropic Claude), guardada só no seu navegador.', i2t: 'O que faz a IA e o que faz o código?', i2: 'A IA explica, orienta ou propõe; o que se pode verificar (soluções, citações, cálculos) é verificado pelo código. Cada app indica os seus limites na ajuda.', i3t: 'Como se citam?', i3: 'Cada app tem autores com ORCID e um DOI do Zenodo. Use o botão «Como citar» da sua ficha.',
-    pie: 'CampusIA UNPHU · Catálogo de aplicações docentes com IA. Cada aplicação é da responsabilidade dos seus autores e distribui-se com licença MIT. São ferramentas de apoio: não substituem a aula nem o critério do docente.',
+    footDev: 'Desenvolvido por', footKey: 'A sua chave de IA fica guardada no seu navegador e nunca é enviada a terceiros.', pie: 'CampusIA UNPHU · Catálogo de aplicações docentes com IA. Cada aplicação é da responsabilidade dos seus autores e distribui-se com licença MIT. São ferramentas de apoio: não substituem a aula nem o critério do docente.',
     abrir: 'Abrir a app', codigo: 'Código', citar: 'Como citar', copiado: 'Citação copiada', doiT: 'DOI em curso', vacio: 'Nenhuma app corresponde à pesquisa.', idiomas: 'es · en · pt', autores: 'Autores'}
 };
 const ES = {abrir: 'Abrir la app', codigo: 'Código', citar: 'Cómo citar', copiado: 'Cita copiada', doiT: 'DOI en trámite', vacio: 'Ninguna app coincide con la búsqueda.', idiomas: 'es · en · pt', ph: 'Buscar por asignatura, código o carrera', autores: 'Autores'};
@@ -106,6 +471,7 @@ function pinta() {
   document.documentElement.lang = L; $('lang').value = L;
   document.querySelectorAll('[data-t]').forEach(el => { const k = el.dataset.t; const v = L === 'es' ? ORIG[k] : T[L][k]; if (v !== undefined) el.innerHTML = el.hasAttribute('data-html') || L === 'es' ? v : esc(v); });
   $('q').placeholder = tx('ph');
+  document.querySelectorAll('.clave[data-lang]').forEach(sec => { sec.hidden = sec.dataset.lang !== L; });
   const q = $('q').value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   const n = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   const vis = APPS.filter(a => !q || n([a.codigo, a.nombre, a.asig[L], a.asig.es, a.plan[L], a.plan.es, a.desc[L], a.autores.map(x => x.n).join(' ')].join(' ')).includes(q));
@@ -122,6 +488,17 @@ $('q').oninput = pinta;
 document.addEventListener('click', async e => { const b = e.target.closest('[data-cita]'); if (!b) return; const a = APPS.find(x => x.id === b.dataset.cita), c = cita(a);
   try { await navigator.clipboard.writeText(c); toast(tx('copiado') + ': ' + c); } catch { prompt(tx('citar'), c); } });
 let _t; function toast(m) { const t = $('toast'); t.textContent = m; t.classList.add('on'); clearTimeout(_t); _t = setTimeout(() => t.classList.remove('on'), 5000); }
+/* Pestañas de proveedor y selector de modelos (sección de la clave) */
+document.querySelectorAll(".clave").forEach(sec => {
+  sec.querySelectorAll("[data-tab]").forEach(b => b.addEventListener("click", () => {
+    sec.querySelectorAll("[data-tab]").forEach(x => { const on = x === b; x.setAttribute("aria-selected", on); x.tabIndex = on ? 0 : -1; });
+    sec.querySelectorAll("[data-panel]").forEach(pn => { pn.hidden = pn.dataset.panel !== b.dataset.tab; });
+  }));
+  sec.querySelectorAll("button[data-prov]").forEach(b => b.addEventListener("click", () => {
+    sec.querySelectorAll("button[data-prov]").forEach(x => x.setAttribute("aria-pressed", x === b));
+    sec.querySelectorAll(".escalera").forEach(e => { e.hidden = e.dataset.prov !== b.dataset.prov; });
+  }));
+});
 pinta();
 </script>
 </body></html>
